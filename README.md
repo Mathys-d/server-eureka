@@ -1,7 +1,7 @@
 # Spring Project — Eureka Server
 
 Ce projet est un **Eureka Server** basé sur **Spring Boot** et **Spring Cloud Netflix Eureka**.  
-Il sert de **serveur de découverte de services** dans une architecture microservices, permettant à d'autres applications (clients) de s'enregistrer et de se découvrir dynamiquement. :contentReference[oaicite:0]{index=0}
+Il sert de **serveur de découverte de services** dans une architecture microservices, permettant à d'autres applications (clients) de s'enregistrer et de se découvrir dynamiquement.
 
 ---
 
@@ -10,7 +10,7 @@ Il sert de **serveur de découverte de services** dans une architecture microser
 - Serveur de découverte Eureka pour microservices  
 - Dashboard d’administration Eureka (accessible via navigateur)  
 - Configuration prête à être utilisée avec d’autres services Spring Boot  
-- Compatible avec Spring Cloud Netflix Eureka Server :contentReference[oaicite:1]{index=1}
+- Compatible avec Spring Cloud Netflix Eureka Server
 
 ---
 
